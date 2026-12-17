@@ -13,11 +13,36 @@ Tudo que sai do Open World (apps, site, imagens, documentação) usa esta identi
 ## A alma
 
 - **Escuro por padrão, claro opcional.** Fundo quase preto azulado, nunca preto puro.
-- **O degradê da logo** (`#38c8ff` → `#1d4ed8`, na diagonal, de cima à esquerda para baixo à direita) é o que dá a assinatura. Use em anéis, barras, selos e destaques, não espalhado por tudo.
+- **O degradê azul da interface** (`#38c8ff` → `#1d4ed8`, na diagonal, de cima à esquerda para baixo à direita) é o que dá a assinatura. Use em anéis, barras, selos e destaques, não espalhado por tudo.
 - **Pontas arredondadas:** linhas, anéis e barras terminam redondos. Nada de canto vivo.
 - **Sombras suaves** no lugar de bordas pretas. A profundidade vem da sombra e da luz, não do contraste duro.
 - **Movimento com propósito:** tudo responde ao mouse (sobe 2px, brilha, afunda 3% no clique), e nada pisca ou pula.
 - **Sempre mais bonito:** cada versão nova tem que ficar igual ou melhor que a anterior, nunca pior.
+
+## Logos
+
+Todo app novo ganha uma logo própria, e ela tem que parecer irmã das outras.
+
+**A receita:**
+
+| Parte | Como é |
+| --- | --- |
+| Fundo | quadrado creme `#f9f8f4`, cantos bem redondos (112 px num quadro de 512) |
+| Símbolo | um só, que diga o que o app faz, grande e centralizado, em escuro `#1b1f27` |
+| Detalhe | uma coisa em ciano `#00e5ff`: olhos, uma órbita, um brilho |
+| Traço | formas cheias, pontas e junções arredondadas |
+| Acabamento | chapado: sem degradê, sem sombra, sem 3D, sem texto dentro |
+
+**Personalidade:** o universo do Open World (planeta, órbita, brilho) entra quando combina. Rosto é do mascote e de app que conversa com a pessoa, como o Open LLMs. Ferramenta ganha símbolo, não carinha: o Open Optimizer é um raio em órbita. O Open Office mantém a logo que já tem.
+
+**Antes de aprovar uma logo:**
+
+- [ ] Dá pra saber o que é em 16 px, na aba do navegador e na barra de tarefas.
+- [ ] Dá pra descrever em uma frase ("um raio com uma órbita ciano").
+- [ ] Do lado das outras, parece da mesma família e não se confunde com nenhuma.
+- [ ] É original: nada copiado de outra marca nem de banco de ícones.
+
+**O que entregar:** SVG, PNG com o fundo creme, versões sem fundo para tema escuro (símbolo creme) e claro (símbolo escuro), o ícone do app (`.ico` de 16 a 256 px) e o banner do README.
 
 ## Cores
 

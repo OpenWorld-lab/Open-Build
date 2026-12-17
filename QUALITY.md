@@ -52,6 +52,7 @@ O workflow [`quality.yml`](https://github.com/OpenWorld-lab/Open-Optimizer/blob/
 Todo projeto novo nasce com:
 
 - a identidade visual deste repositório (`brand/`): sites usam o `tokens.css`, apps leem o `tokens.json`, sem cor, canto ou sombra inventados fora dela;
+- uma logo própria no estilo da família, seguindo o [guia de logos](brand/BRAND.md#logos), aplicada no app, no ícone, na abertura, no README, nos prints e no site;
 - este padrão de qualidade e os dois workflows (`release.yml` com o portão, `quality.yml`), copiados do Open Optimizer e ajustados;
 - atualização automática (como `src/update.rs`) e `build.json` publicado a cada push;
 - README em português com o que faz, prints e como baixar;
