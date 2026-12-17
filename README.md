@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" alt="Open Build" width="100%"></p>
+
 <p align="center"><img src="brand/logo.png" width="96" alt="Open World"></p>
 
 <h1 align="center">Open Build</h1>
